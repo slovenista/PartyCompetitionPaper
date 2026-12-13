@@ -1,0 +1,24 @@
+﻿section;type;resultat;mesure;valeur
+2.3;;;France métropolitaine : part d'immigrés pondérée par la population (%);8,209104910090394
+2.3;pres;;traitées : part d'immigrés pondérée par la population (%);3,5144396542669925
+2.3;euro;;traitées : part d'immigrés pondérée par la population (%);3,658639136481504
+2.3;pres;rn_exp;2017, communes rurales (densité 5 à 7) : part moyenne pondérée par les inscrits (%);25,72781391848679
+2.3;pres;radical_left_exp;2017, communes rurales (densité 5 à 7) : part moyenne pondérée par les inscrits (%);19,50110252877364
+2.3;pres;rn_exp;2017, autres communes : part moyenne pondérée par les inscrits (%);19,162258654640066
+2.3;pres;radical_left_exp;2017, autres communes : part moyenne pondérée par les inscrits (%);22,675295364770147
+3.3.1;;;communes sans généraliste en 2007 qui en ont un dans un millésime 2008-2021;696,0
+3.3.2;pres;;communes retirées par le support commun;15,0
+3.3.2;pres;;dont traitées;1,0
+3.3.2;pres;;sans support commun : écart absolu maximal avec l'estimation principale (points);0,020409305749000906
+3.3.2;euro;;communes retirées par le support commun;21,0
+3.3.2;euro;;dont traitées;1,0
+3.3.2;euro;;sans support commun : écart absolu maximal avec l'estimation principale (points);0,11655362905366756
+4.1;euro;;traitées, première élection après la fermeture : ratio moyen exprimés/inscrits (%);48,26510718813997
+5;pres;;traitées : distance médiane à la commune la plus proche avec un généraliste, millésime de la fermeture (km);4,215474697513241
+5;pres;;traitées : part à moins de 10 km (%);98,10725552050474
+5;pres;;traitées : part avec un centre de santé (BPE D108), millésime de la fermeture (%);2,3133543638275498
+5;euro;;traitées : distance médiane à la commune la plus proche avec un généraliste, millésime de la fermeture (km);4,206290127568738
+5;euro;;traitées : part à moins de 10 km (%);98,36601307189542
+5;euro;;traitées : part avec un centre de santé (BPE D108), millésime de la fermeture (%);2,287581699346405
+Annexe D;pres;;communes à risque sans données 1999 (exclues);4,0
+Annexe D;euro;;communes à risque sans données 1999 (exclues);4,0
